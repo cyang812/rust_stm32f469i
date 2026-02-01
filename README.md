@@ -99,8 +99,8 @@ Serial communication demo with terminal interaction.
 **Features:**
 
 - Send and receive data over UART
-- Terminal echo example
-- Serial data logging
+- Terminal echo via ST-Link VCP (USART3, PB10/PB11)
+- Simple prompt-based interaction
 
 **Getting Started:**
 

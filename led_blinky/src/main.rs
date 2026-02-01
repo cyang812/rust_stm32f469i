@@ -63,23 +63,23 @@ fn main() -> ! {
             freq,
         );
 
-        // // Sequential blink
-        // sequential_blink(
-        //     &mut led_green,
-        //     &mut led_orange,
-        //     &mut led_red,
-        //     &mut led_blue,
-        //     freq,
-        // );
+        // Sequential blink
+        sequential_blink(
+            &mut led_green,
+            &mut led_orange,
+            &mut led_red,
+            &mut led_blue,
+            freq,
+        );
 
-        // // Running light effect
-        // running_light(
-        //     &mut led_green,
-        //     &mut led_orange,
-        //     &mut led_red,
-        //     &mut led_blue,
-        //     freq,
-        // );
+        // Running light effect
+        running_light(
+            &mut led_green,
+            &mut led_orange,
+            &mut led_red,
+            &mut led_blue,
+            freq,
+        );
     }
 }
 

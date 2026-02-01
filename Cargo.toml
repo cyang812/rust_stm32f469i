@@ -1,6 +1,7 @@
 [workspace]
 members = [
     "led_blinky",
+    "uart_io",
 ]
 resolver = "2"
 
