@@ -1,0 +1,20 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Debugger / flash tools
+*.elf
+*.map
+*.bin
