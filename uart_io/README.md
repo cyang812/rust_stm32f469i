@@ -14,8 +14,8 @@ This demo uses **USART6**:
 
 | Function | GPIO | Pin | AF |
 |----------|------|-----|----|
-| TX       | GPIOG | PG14 | AF8 |
-| RX       | GPIOG | PG9  | AF8 |
+| TX       | GPIOC | PC6  | AF8 |
+| RX       | GPIOC | PC7  | AF8 |
 
 ## Build
 

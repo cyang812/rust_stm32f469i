@@ -20,11 +20,11 @@ fn main() -> ! {
     let rcc = dp.RCC.constrain();
     let clocks = rcc.cfgr.sysclk(16.MHz()).freeze();
 
-    // USART6 on PG14/PG9
-    let gpiog = dp.GPIOG.split();
-    let tx = gpiog.pg14.into_alternate::<8>().speed(Speed::VeryHigh);
-    let rx = gpiog
-        .pg9
+    // USART6 on PC6/PC7
+    let gpioc = dp.GPIOC.split();
+    let tx = gpioc.pc6.into_alternate::<8>().speed(Speed::VeryHigh);
+    let rx = gpioc
+        .pc7
         .into_alternate::<8>()
         .internal_pull_up(true)
         .speed(Speed::VeryHigh);
@@ -38,10 +38,7 @@ fn main() -> ! {
     .unwrap();
     let (mut tx, mut rx) = serial.split();
 
-    uart_write_str(
-        &mut tx,
-        "\r\nUART echo ready (USART6 PG14/PG9 @115200).\r\n",
-    );
+    uart_write_str(&mut tx, "\r\nUART echo ready (USART6 PC6/PC7 @115200).\r\n");
     uart_write_str(&mut tx, "Type and I will echo.\r\n");
     uart_write_str(&mut tx, "uart> ");
 
